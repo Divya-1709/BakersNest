@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "802873634623",
+    "project_id": "bakes-8ccad",
+    "storage_bucket": "bakes-8ccad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802873634623:android:ea7cb8a55fb086c04a2d8a",
+        "android_client_info": {
+          "package_name": "com.bakers.nest.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "802873634623-r1p5i9348o0g3vgbo44cg6usvplqavfd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bakers.nest.app",
+            "certificate_hash": "90093eb6f52a2ab086c5ffc5b26d0b9cb7574584"
+          }
+        },
+        {
+          "client_id": "802873634623-4vgn42svtki4e9ve9f24mufvehh8fabl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDINyJGxYtWNN1Z1IPvMSY9jTKk9ejCt50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "802873634623-4vgn42svtki4e9ve9f24mufvehh8fabl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,47 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android
+/android/.gradle/
+/android/app/build/
+/android/local.properties
+/captures/
+.gradle/
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+.cxx/
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+
+# macOS
+/macos/Pods/
+
+# Web
+/build/web/
+
+# Generated files
+GeneratedPluginRegistrant.java
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Firebase / secrets
+key.properties
+**/*.keystore
+**/*.jks
+
+# Misc
+.DS_Store

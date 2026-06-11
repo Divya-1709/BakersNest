@@ -1,0 +1,60 @@
+name: bakersnest
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.5
+
+  # Google Fonts
+  google_fonts: ^8.0.2
+
+  # Local Storage
+  shared_preferences: ^2.5.4
+
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.1.3
+  cloud_firestore: ^5.2.1
+  firebase_storage: ^12.1.3
+  firebase_messaging: ^15.0.3
+  google_sign_in: ^6.1.6
+
+  # Image Handling (for multi-image upload)
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+  http: ^1.1.0
+  # UI Extras
+  smooth_page_indicator: ^1.1.0
+  
+  # Video Player
+  video_player: ^2.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  # Package to generate app icons
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21 # should be same as your android/app/build.gradle.kts minSdk
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
